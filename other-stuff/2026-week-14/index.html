@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 14 — Fantasy Football — W Jamm</title>
+<meta name="description" content="NUVI Alumni 2026, Week 14: points standings through Week 13, waiver report, FAAB market read, and ranked roster moves for Team Whitehead.">
+<link rel="stylesheet" href="../../cfm/cfm.css">
+<style>
+  .tbl { width: 100%; border-collapse: collapse; margin: 1rem 0 1.25rem; font-size: 0.93rem; }
+  .tbl th, .tbl td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  .tbl th { color: var(--ink-soft); font-size: 0.78rem; letter-spacing: 0.07em; text-transform: uppercase; font-weight: 700; }
+  .tbl td.num, .tbl th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .tag { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em;
+         text-transform: uppercase; padding: 0.15rem 0.5rem; border-radius: 999px;
+         border: 1px solid var(--rule); color: var(--ink-soft); white-space: nowrap; }
+  .tag.hi { color: var(--accent); border-color: var(--accent); }
+  .move { border: 1px solid var(--rule); border-radius: 12px; background: var(--card);
+          padding: 1.2rem 1.4rem; margin: 1.25rem 0; }
+  .move h3 { margin-top: 0; }
+  .move .line { color: var(--ink-soft); font-size: 0.9rem; margin-bottom: 0.9rem; }
+  .move .line strong { color: var(--ink); }
+  .alert { border-left: 3px solid var(--accent); padding: 0.3rem 0 0.3rem 1.1rem; margin: 1.25rem 0; }
+  .stamp { color: var(--ink-soft); font-size: 0.85rem; }
+  .pt { display: inline-block; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.06em;
+        padding: 0.1rem 0.34rem; border-radius: 4px; border: 1px solid var(--accent); color: var(--accent); }
+  .zero { color: var(--ink-soft); }
+  .sc { color: var(--ink-soft); font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <nav class="site-nav"><a href="../">← Fantasy Football</a></nav>
+  <p class="kicker">NUVI Alumni 2026</p>
+  <h1>Week 14</h1>
+  <p class="sub">Team Whitehead · 10 points, 7th in the standings · five top-five weeks · 1,436.94 points for · $70 FAAB remaining · waiver priority 4th of 10 · 4 points behind 5th place · no Week 14 byes on the roster (ARI and DAL are off)</p>
+
+  <h2>Standings</h2>
+  <p class="stamp">Through Week 13 · Weeks 1–9: one point for winning your matchup, one point for a weekly top-five score · from Week 10: 2 points per top-five finish, and matchups no longer count · ties broken by total points for · computed from every team's weekly score on the ESPN API</p>
+
+  <div class="scroll">
+  <table class="tbl">
+    <thead><tr><th class="num">#</th><th>Team</th><th class="num">Pts</th><th class="num">Record (Wk 1–9)</th><th class="num">Top 5</th><th class="num">Points For</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td>Team Jensen</td><td class="num"><strong>21</strong></td><td class="num">7–2</td><td class="num">11</td><td class="num">1604.40</td></tr>
+      <tr><td class="num">2</td><td>Team Carvalho</td><td class="num"><strong>19</strong></td><td class="num">7–2</td><td class="num">8</td><td class="num">1620.54</td></tr>
+      <tr><td class="num">3</td><td>Chuban Missles</td><td class="num"><strong>17</strong></td><td class="num">6–3</td><td class="num">9</td><td class="num">1731.74</td></tr>
+      <tr><td class="num">4</td><td>His Airdness</td><td class="num"><strong>16</strong></td><td class="num">5–4</td><td class="num">8</td><td class="num">1575.60</td></tr>
+      <tr><td class="num">5</td><td>Team Carnahan</td><td class="num"><strong>14</strong></td><td class="num">4–5</td><td class="num">7</td><td class="num">1566.62</td></tr>
+      <tr><td class="num">6</td><td>Team Stowell</td><td class="num"><strong>12</strong></td><td class="num">5–4</td><td class="num">6</td><td class="num">1489.18</td></tr>
+      <tr><td class="num">7</td><td>Team Whitehead</td><td class="num"><strong>10</strong></td><td class="num">3–6</td><td class="num">5</td><td class="num">1436.94</td></tr>
+      <tr><td class="num">8</td><td>Team Lackey</td><td class="num"><strong>10</strong></td><td class="num">5–4</td><td class="num">5</td><td class="num">1389.26</td></tr>
+      <tr><td class="num">9</td><td>Cee Deez Nuts</td><td class="num"><strong>7</strong></td><td class="num">3–6</td><td class="num">4</td><td class="num">1393.76</td></tr>
+      <tr><td class="num">10</td><td>This Sucks</td><td class="num"><strong>4</strong></td><td class="num">0–9</td><td class="num">2</td><td class="num">1237.88</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>How the points were earned</h3>
+  <div class="scroll">
+  <table class="tbl">
+    <thead><tr><th>Team</th><th class="num">Wk 1</th><th class="num">Wk 2</th><th class="num">Wk 3</th><th class="num">Wk 4</th><th class="num">Wk 5</th><th class="num">Wk 6</th><th class="num">Wk 7</th><th class="num">Wk 8</th><th class="num">Wk 9</th><th class="num">Wk 10</th><th class="num">Wk 11</th><th class="num">Wk 12</th><th class="num">Wk 13</th><th class="num">Total</th></tr></thead>
+    <tbody>
+      <tr><td>Team Jensen</td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">132.16</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">110.80</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">137.44</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">112.48</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">136.76</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">123.46</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">122.42</span></td><td class="num"><span class="pt">W</span><br><span class="sc">106.10</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">138.78</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">130.36</span></td><td class="num"><span class="zero">—</span><br><span class="sc">84.80</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">128.92</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">139.92</span></td><td class="num"><strong>21</strong></td></tr>
+      <tr><td>Team Carvalho</td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">153.00</span></td><td class="num"><span class="pt">W</span><br><span class="sc">108.70</span></td><td class="num"><span class="zero">—</span><br><span class="sc">88.86</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">128.58</span></td><td class="num"><span class="pt">W</span><br><span class="sc">128.04</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">138.70</span></td><td class="num"><span class="pt">W</span><br><span class="sc">110.32</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">115.98</span></td><td class="num"><span class="zero">—</span><br><span class="sc">95.80</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">153.26</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">112.36</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">130.02</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">156.92</span></td><td class="num"><strong>19</strong></td></tr>
+      <tr><td>Chuban Missles</td><td class="num"><span class="pt">W</span><br><span class="sc">108.96</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">124.88</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">133.90</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">172.94</span></td><td class="num"><span class="zero">—</span><br><span class="sc">124.00</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">110.86</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">146.28</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">187.18</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">134.52</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">135.96</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">134.90</span></td><td class="num"><span class="zero">—</span><br><span class="sc">125.22</span></td><td class="num"><span class="zero">—</span><br><span class="sc">92.14</span></td><td class="num"><strong>17</strong></td></tr>
+      <tr><td>His Airdness</td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">150.12</span></td><td class="num"><span class="zero">—</span><br><span class="sc">98.66</span></td><td class="num"><span class="zero">—</span><br><span class="sc">101.04</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">130.90</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">135.26</span></td><td class="num"><span class="zero">—</span><br><span class="sc">79.38</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">122.12</span></td><td class="num"><span class="zero">—</span><br><span class="sc">107.60</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">106.28</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">179.92</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">161.86</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">134.06</span></td><td class="num"><span class="zero">—</span><br><span class="sc">68.40</span></td><td class="num"><strong>16</strong></td></tr>
+      <tr><td>Team Carnahan</td><td class="num"><span class="pt">T5</span><br><span class="sc">129.52</span></td><td class="num"><span class="zero">—</span><br><span class="sc">94.82</span></td><td class="num"><span class="zero">—</span><br><span class="sc">100.36</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">124.48</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">164.16</span></td><td class="num"><span class="pt">W</span><br><span class="sc">110.60</span></td><td class="num"><span class="zero">—</span><br><span class="sc">115.44</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">107.96</span></td><td class="num"><span class="pt">W</span><br><span class="sc">102.66</span></td><td class="num"><span class="zero">—</span><br><span class="sc">121.42</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">119.80</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">163.70</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">111.70</span></td><td class="num"><strong>14</strong></td></tr>
+      <tr><td>Team Stowell</td><td class="num"><span class="pt">W</span><br><span class="sc">110.10</span></td><td class="num"><span class="zero">—</span><br><span class="sc">100.36</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">125.84</span></td><td class="num"><span class="zero">—</span><br><span class="sc">97.60</span></td><td class="num"><span class="zero">—</span><br><span class="sc">107.94</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">118.12</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">123.78</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">113.30</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">120.00</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">140.42</span></td><td class="num"><span class="zero">—</span><br><span class="sc">101.70</span></td><td class="num"><span class="zero">—</span><br><span class="sc">128.64</span></td><td class="num"><span class="zero">—</span><br><span class="sc">101.38</span></td><td class="num"><strong>12</strong></td></tr>
+      <tr><td>Team Whitehead</td><td class="num"><span class="pt">T5</span><br><span class="sc">118.06</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">114.22</span></td><td class="num"><span class="zero">—</span><br><span class="sc">84.26</span></td><td class="num"><span class="pt">W</span><br><span class="sc">109.42</span></td><td class="num"><span class="zero">—</span><br><span class="sc">115.00</span></td><td class="num"><span class="zero">—</span><br><span class="sc">95.60</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">148.08</span></td><td class="num"><span class="zero">—</span><br><span class="sc">98.56</span></td><td class="num"><span class="zero">—</span><br><span class="sc">72.56</span></td><td class="num"><span class="zero">—</span><br><span class="sc">99.70</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">130.46</span></td><td class="num"><span class="zero">—</span><br><span class="sc">113.14</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">137.88</span></td><td class="num"><strong>10</strong></td></tr>
+      <tr><td>Team Lackey</td><td class="num"><span class="zero">—</span><br><span class="sc">86.98</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">143.20</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">136.74</span></td><td class="num"><span class="zero">—</span><br><span class="sc">96.98</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">130.68</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">114.24</span></td><td class="num"><span class="zero">—</span><br><span class="sc">116.26</span></td><td class="num"><span class="zero">—</span><br><span class="sc">107.32</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">134.98</span></td><td class="num"><span class="zero">—</span><br><span class="sc">88.90</span></td><td class="num"><span class="zero">—</span><br><span class="sc">44.50</span></td><td class="num"><span class="zero">—</span><br><span class="sc">105.12</span></td><td class="num"><span class="zero">—</span><br><span class="sc">83.36</span></td><td class="num"><strong>10</strong></td></tr>
+      <tr><td>Cee Deez Nuts</td><td class="num"><span class="zero">—</span><br><span class="sc">114.20</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">109.02</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">134.20</span></td><td class="num"><span class="zero">—</span><br><span class="sc">108.38</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">154.62</span></td><td class="num"><span class="zero">—</span><br><span class="sc">93.88</span></td><td class="num"><span class="zero">—</span><br><span class="sc">91.00</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">119.78</span></td><td class="num"><span class="zero">—</span><br><span class="sc">87.92</span></td><td class="num"><span class="zero">—</span><br><span class="sc">104.46</span></td><td class="num"><span class="zero">—</span><br><span class="sc">83.64</span></td><td class="num"><span class="zero">—</span><br><span class="sc">107.60</span></td><td class="num"><span class="zero">—</span><br><span class="sc">85.06</span></td><td class="num"><strong>7</strong></td></tr>
+      <tr><td>This Sucks</td><td class="num"><span class="zero">—</span><br><span class="sc">81.32</span></td><td class="num"><span class="zero">—</span><br><span class="sc">85.88</span></td><td class="num"><span class="zero">—</span><br><span class="sc">102.84</span></td><td class="num"><span class="zero">—</span><br><span class="sc">110.26</span></td><td class="num"><span class="zero">—</span><br><span class="sc">96.90</span></td><td class="num"><span class="zero">—</span><br><span class="sc">83.24</span></td><td class="num"><span class="zero">—</span><br><span class="sc">79.72</span></td><td class="num"><span class="zero">—</span><br><span class="sc">57.86</span></td><td class="num"><span class="zero">—</span><br><span class="sc">89.54</span></td><td class="num"><span class="zero">—</span><br><span class="sc">126.94</span></td><td class="num"><span class="zero">—</span><br><span class="sc">83.86</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">132.74</span></td><td class="num"><span class="pt">T5 ×2</span><br><span class="sc">106.78</span></td><td class="num"><strong>4</strong></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>Weekly top-five cut line</h3>
+  <ul>
+    <li><strong>Week 1</strong>: cut line 118.06. Sixth place (Cee Deez Nuts) scored 114.20, a 3.86-point miss. Top five: Team Carvalho 153.00, His Airdness 150.12, Team Jensen 132.16, Team Carnahan 129.52, Team Whitehead 118.06.</li>
+    <li><strong>Week 2</strong>: cut line 109.02. Sixth place (Team Carvalho) scored 108.70, a <strong>0.32-point miss</strong>. Top five: Team Lackey 143.20, Chuban Missles 124.88, Team Whitehead 114.22, Team Jensen 110.80, Cee Deez Nuts 109.02.</li>
+    <li><strong>Week 3</strong>: cut line 125.84. Sixth place (This Sucks) scored 102.84, a 23.00-point miss. Top five: Team Jensen 137.44, Team Lackey 136.74, Cee Deez Nuts 134.20, Chuban Missles 133.90, Team Stowell 125.84.</li>
+    <li><strong>Week 4</strong>: cut line 112.48. Sixth place (This Sucks) scored 110.26, a <strong>2.22-point miss</strong>. Top five: Chuban Missles 172.94, His Airdness 130.90, Team Carvalho 128.58, Team Carnahan 124.48, Team Jensen 112.48.</li>
+    <li><strong>Week 5</strong>: cut line 130.68. Sixth place (Team Carvalho) scored 128.04, a <strong>2.64-point miss</strong>. Top five: Team Carnahan 164.16, Cee Deez Nuts 154.62, Team Jensen 136.76, His Airdness 135.26, Team Lackey 130.68.</li>
+    <li><strong>Week 6</strong>: cut line 110.86. Sixth place (Team Carnahan) scored 110.60, a <strong>0.26-point miss</strong>. Top five: Team Carvalho 138.70, Team Jensen 123.46, Team Stowell 118.12, Team Lackey 114.24, Chuban Missles 110.86.</li>
+    <li><strong>Week 7</strong>: cut line 122.12. Sixth place (Team Lackey) scored 116.26, a 5.86-point miss. Top five: Team Whitehead 148.08, Chuban Missles 146.28, Team Stowell 123.78, Team Jensen 122.42, His Airdness 122.12.</li>
+    <li><strong>Week 8</strong>: cut line 107.96. Sixth place (His Airdness) scored 107.60, a <strong>0.36-point miss</strong>. Top five: Chuban Missles 187.18, Cee Deez Nuts 119.78, Team Carvalho 115.98, Team Stowell 113.30, Team Carnahan 107.96.</li>
+    <li><strong>Week 9</strong>: cut line 106.28. Sixth place (Team Carnahan) scored 102.66, a 3.62-point miss. Top five: Team Jensen 138.78, Team Lackey 134.98, Chuban Missles 134.52, Team Stowell 120.00, His Airdness 106.28.</li>
+    <li><strong>Week 10</strong> (2 pts each): cut line 130.36. Sixth place (This Sucks) scored 126.94, a 3.42-point miss. Top five: His Airdness 179.92, Team Carvalho 153.26, Team Stowell 140.42, Chuban Missles 135.96, Team Jensen 130.36.</li>
+    <li><strong>Week 11</strong> (2 pts each): cut line 112.36. Sixth place (Team Stowell) scored 101.70, a 10.66-point miss. Top five: His Airdness 161.86, Chuban Missles 134.90, Team Whitehead 130.46, Team Carnahan 119.80, Team Carvalho 112.36.</li>
+    <li><strong>Week 12</strong> (2 pts each): cut line 128.92. Sixth place (Team Stowell) scored 128.64, a <strong>0.28-point miss</strong>. Top five: Team Carnahan 163.70, His Airdness 134.06, This Sucks 132.74, Team Carvalho 130.02, Team Jensen 128.92.</li>
+    <li><strong>Week 13</strong> (2 pts each): cut line 106.78. Sixth place (Team Stowell) scored 101.38, a 5.40-point miss. Top five: Team Carvalho 156.92, Team Jensen 139.92, Team Whitehead 137.88, Team Carnahan 111.70, This Sucks 106.78.</li>
+  </ul>
+
+  <h3>What the table says</h3>
+  <p><strong>Team Jensen leads at 21, with Team Carvalho two back at 19.</strong> Both scored in Week 13: Carvalho posted the week's best score (156.92) and Jensen was second (139.92). Chuban Missles (92.14, 7th) and His Airdness (68.40, last) both missed, so the top four are now spread across five points instead of three. Chuban Missles still leads every team in points for (1,731.74) and wins any tie it lands in.</p>
+  <p><strong>Week 13 had the lowest cut line since Week 9: 106.78.</strong> Six teams scored under 107. This Sucks took the last spot with 106.78, its second top-five in a row after none in the first eleven weeks. Stowell was sixth again (101.38, 5.40 short). That makes three straight weeks Stowell has finished sixth, and each of those misses was worth 2 points.</p>
+  <p><strong>The cut line has no fixed level.</strong> Since Week 10 it has been 130.36, 112.36, 128.92 and 106.78. A score of 115 was worth 2 points in two of those weeks and nothing in the other two. No team can plan for a number. The useful habit is the same one every week: put the highest-ceiling lineup out there, because a 110 and a 125 can land on either side of the line.</p>
+  <p><strong>The middle is tight.</strong> Carnahan (14) holds 5th, Stowell has 12, and Team Whitehead and Team Lackey are level at 10, separated by points for. With four weeks left and 2 points per top-five, every team from 5th to 8th is within two good weeks of each other. Team Whitehead's 137.88 was 3rd in Week 13: Rome Odunze (29.9) and Saquon Barkley (23.8) carried it while Jonathan Taylor and Zay Flowers were on bye.</p>
+
+  <h2>Waiver Report (Tuesday)</h2>
+  <p class="stamp">Generated Tuesday, December 8, 2026, about 2:30pm MT · all Week 13 games final · league data pulled live from the ESPN API · all 400 pool players checked are on waivers until claims process Wednesday, December 9, at 1:00am MT · Week 14 byes: ARI, DAL</p>
+
+  <h3>The short version</h3>
+  <ul>
+    <li><strong>First, the lineup: Jonathan Taylor and Zay Flowers are still on your bench in ESPN after their bye.</strong> Put both back in before Sunday. Neither claim below matters as much as that.</li>
+    <li><strong>Bid $17 on Pat Bryant (WR, DEN). No drop needed.</strong> You have an open bench spot (13 players plus Malik Washington in the IR slot). Bryant is the top add in nearly every national column this week.</li>
+    <li><strong>Bid $4 on Emanuel Wilson (RB, SEA) and drop Rachaad White.</strong> Wilson is now Seattle's No. 2 back and had 14 carries for 87 yards Monday night. White scored 0.0 in Week 13.</li>
+    <li><strong>Optional, free Wednesday: Will Shipley (RB, PHI), dropping Jordyn Tyson.</strong> Barkley insurance only.</li>
+    <li>You have $70 and four processing nights left. FAAB is worth nothing after Week 17, so this is the week to spend some of it.</li>
+  </ul>
+
+  <h3>Where the roster stands</h3>
+  <div class="scroll">
+  <table class="tbl">
+    <thead><tr><th>Pos</th><th>Player</th><th>Wk 13</th><th>Wk 14</th><th>Note</th></tr></thead>
+    <tbody>
+      <tr><td>QB</td><td>Josh Allen (BUF)</td><td class="num">21.7</td><td>@ GB (Sun night)</td><td>Bounced back from 3.5. Only QB on the roster, no bye left.</td></tr>
+      <tr><td>RB</td><td>Jonathan Taylor (IND)</td><td class="num">bye</td><td>@ PHI</td><td><strong>On your bench in ESPN right now. Start him.</strong> His backup Seth McGowan (hamstring) is still out, so Taylor's workload is up. Rest of season: @TEN, CIN, @CLE.</td></tr>
+      <tr><td>RB</td><td>Saquon Barkley (PHI)</td><td class="num">23.8</td><td>vs IND</td><td>Played through the stinger with no designation and had his best game in weeks.</td></tr>
+      <tr><td>RB</td><td>Jonah Coleman (DEN)</td><td class="num">16.3</td><td>@ NYJ</td><td>FLEX starter. 15.2 and 16.3 in his last two.</td></tr>
+      <tr><td>RB</td><td>Keaton Mitchell (LAC)</td><td class="num">1.8</td><td>@ LV</td><td>Back from the knee injury: 40% of snaps and 18 routes in Week 13 behind Omarion Hampton, but little production. ESPN projects 9.2.</td></tr>
+      <tr><td>RB</td><td>Rachaad White (WSH)</td><td class="num">0.0</td><td>vs HOU</td><td>ESPN projects 2.2. <strong>Drop.</strong></td></tr>
+      <tr><td>WR</td><td>Zay Flowers (BAL)</td><td class="num">bye</td><td>vs TB</td><td><strong>Also on your bench in ESPN. Start him.</strong></td></tr>
+      <tr><td>WR</td><td>Rome Odunze (CHI)</td><td class="num">29.9</td><td>@ MIA</td><td>26.7 and 29.9 in his last two. He's a locked starter now.</td></tr>
+      <tr><td>WR</td><td>KC Concepcion (CLE)</td><td class="num">17.4</td><td>vs ATL</td><td>Played through the hamstring.</td></tr>
+      <tr><td>WR</td><td>Jameson Williams (DET)</td><td class="num">3.4</td><td>vs TEN</td><td>Boom-or-bust as ever. If Jahmyr Gibbs (ankle) sits, Detroit may throw more.</td></tr>
+      <tr><td>WR</td><td>Jaylen Waddle (DEN)</td><td class="num">10.6</td><td>@ NYJ</td><td>Hasn't topped 7 targets since Week 2. Pat Bryant led Denver's receivers in snaps, routes and targets last week.</td></tr>
+      <tr><td>WR</td><td>Jordyn Tyson (NO)</td><td class="num">5.8</td><td>@ CAR</td><td>Four quiet games in a row (6.8, 5.8 the last two). Sixth WR. <strong>Drop candidate.</strong></td></tr>
+      <tr><td>TE</td><td>George Kittle (SF)</td><td class="num">14.8</td><td>vs LAR</td><td></td></tr>
+      <tr><td>IR</td><td>Malik Washington (MIA)</td><td class="num">—</td><td>—</td><td>Torn ACL. Properly parked in the IR slot, which is why a bench spot is open.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p><strong>Week 14 shape:</strong> Allen; Taylor and Barkley at RB; Flowers and Odunze at WR; Kittle; Coleman in one FLEX; and one of Concepcion, Williams, Waddle or Bryant in the other. Nobody is on bye. The starting eight is as strong as it has been all year. The bench behind it is thin at RB: if Taylor or Barkley misses a game, the replacement today is Mitchell or White. Moves 2 and 3 are about that.</p>
+
+  <h3>The ranked moves</h3>
+
+  <div class="move">
+    <h3>1. Add Pat Bryant (WR, DEN) — bid $17 — no drop (open bench spot)</h3>
+    <p class="line"><strong>Conviction: medium.</strong> Expected competition: one or two bidders. $1 will not win him.</p>
+    <p>Bryant caught 8 of 8 targets for 115 yards and two touchdowns against Miami. He led Denver's receivers in snaps (46), routes (20) and targets. Courtland Sutton wasn't targeted once, and Waddle has not clicked with Bo Nix. Footballguys and CBS both call him the top waiver priority of the week.</p>
+    <p><strong>My read is cooler than the columns.</strong> Twenty routes is a small number, and being targeted on 40% of them won't last. One analysis I read says exactly that. Denver's next two opponents are the Jets and Raiders, then Buffalo and New England. I'd put him at a WR3 with a wide range, not a new WR1. But that profile fits this league's format: a volatile receiver who can score 25 is worth more here than a steady 9. On your roster he competes directly with Waddle and Williams for the last FLEX, and he'd be the better play than Waddle this week.</p>
+    <p><strong>Why $17.</strong> National advice runs from 8–10% (Yahoo) to 20–25% (RotoBaller). In this league, the top consensus add went for $15–18 during the middle of the season (Woody Marks $18, Corey Kiner $15, Tyreek Hill $15), and for nothing in the last two weeks (Justice Hill, unclaimed). The teams that could bid: Jensen ($55, has paid exactly $15 twice, Parker Washington Q), Carnahan ($55, owns Sutton, but has a bigger problem at RB this week), Chuban Missles ($69, Tee Higgins Q), and Stowell ($98, thin at WR, but has spent $2 all year). His Airdness has $8 left. $17 clears Jensen's usual $15 by two. You lose ties to Cee Deez Nuts, Lackey and Stowell only.</p>
+    <p>You also don't have to drop anyone, so the only cost is FAAB that expires in four weeks. If you want to pay less, $11 beats everything but a habitual $15.</p>
+  </div>
+
+  <div class="move">
+    <h3>2. Add Emanuel Wilson (RB, SEA) — bid $4 — drop Rachaad White</h3>
+    <p class="line"><strong>Conviction: medium-high.</strong> Expected competition: one bidder, possibly at $0–3.</p>
+    <p>Jadarian Price tore his ACL in practice last Thursday and is out for the season. Wilson went from a healthy scratch in Week 12 to 14 carries for 87 yards and a 15-yard catch in Monday night's 36–10 win over Dallas, behind Zach Charbonnet's 23 carries. Some of that was garbage time in a blowout. Even so, Seattle is running the ball a lot (37 RB carries), and Wilson is one Charbonnet injury from a lead role. Charbonnet had a shoulder issue two weeks ago. Seattle's schedule: NYG, @PHI, LAR, @CAR.</p>
+    <p>For you, Wilson replaces White as the fourth RB. White scored 0.0 and is projected at 2.2. Wilson is projected at 8.0 as a backup and would be a real start if Taylor or Barkley sat.</p>
+    <p><strong>Why $4.</strong> CBS and Yahoo say 5–10%. Here, backup RBs go for $1–3: Carvalho paid $3 for Devin Singletary last week. Carvalho ($27) already rosters seven RBs and might bid again at that level. This Sucks owns Charbonnet but has $0 left and sits behind you in waiver order, so any bid of $1 beats it. $4 covers a $3 Carvalho bid.</p>
+  </div>
+
+  <div class="move">
+    <h3>3. Optional: Will Shipley (RB, PHI) — $0 Wednesday morning — drop Jordyn Tyson</h3>
+    <p class="line"><strong>Conviction: low.</strong> Expected competition: none (5% rostered, unclaimed last week).</p>
+    <p>Barkley has left four games early this season. Shipley is his direct backup and took 10 carries when Barkley went out on Thanksgiving. He has no value while Barkley plays, which is why he's a free add and not a bid. Tyson is the sixth receiver on a roster that starts at most four, and he would be seventh after Bryant.</p>
+    <p>If you'd rather keep Tyson, drop Keaton Mitchell instead. I'd keep Mitchell for one more week: he got 40% of the Chargers' snaps in his first game back. Skip this move entirely if you lose the Bryant bid and want Tyson as WR depth.</p>
+  </div>
+
+  <h3>Passing on</h3>
+  <ul>
+    <li><strong>Sione Vaki (RB, DET):</strong> the other headline add. Jahmyr Gibbs has a low ankle sprain and is day-to-day. CBS suggests 15% of budget. I'd pass for two reasons. Dan Campbell said Isiah Pacheco comes off IR if Gibbs can't play, so Vaki would share the work. And Team Carnahan owns Gibbs, has $55, and has every reason to outbid you for a player who wouldn't start for you.</li>
+    <li><strong>Sean Tucker (RB, TB):</strong> Bucky Irving's backup now that Kenny Gainwell is on IR. Also a Carnahan player's handcuff. No role unless Irving is hurt.</li>
+    <li><strong>Konata Mumpfield (WR, LAR):</strong> a full-time role with Puka Nacua out. He'd be a seventh receiver for you.</li>
+    <li><strong>Josh Downs and Khalil Shakir:</strong> the most-rostered players in the pool (74% and 69% nationally), both projected around 10. Depth receivers you don't need. Shakir is Allen's teammate if you ever want the stack.</li>
+    <li><strong>A backup QB (Bo Nix, Fernando Mendoza, Anthony Richardson):</strong> all free here. Allen has no bye left. Add one only if Allen gets hurt.</li>
+  </ul>
+
+  <h3>Likely to pass waivers unclaimed (free Wednesday morning)</h3>
+  <p>Almost everyone, as usual. Last week four claims went through league-wide, and the highest was $10. Expect these to clear: <strong>Will Shipley, Sean Tucker, Konata Mumpfield, Josh Downs, Khalil Shakir, Bo Nix</strong> and every other QB. The three I expect to draw bids are <strong>Bryant, Vaki and Wilson</strong>. If you lose Wilson, check Wednesday morning for whoever the winner dropped. This Sucks tends to make its free adds before 8am.</p>
+
+  <h3>League FAAB and bidding read</h3>
+  <div class="scroll">
+  <table class="tbl">
+    <thead><tr><th>Team</th><th class="num">FAAB left</th><th class="num">Waiver #</th><th>Read</th></tr></thead>
+    <tbody>
+      <tr><td>Cee Deez Nuts</td><td class="num">$100</td><td class="num">1</td><td>Hasn't spent a FAAB dollar all season.</td></tr>
+      <tr><td>Team Lackey</td><td class="num">$100</td><td class="num">2</td><td>Hasn't spent a FAAB dollar all season.</td></tr>
+      <tr><td>Team Stowell</td><td class="num">$98</td><td class="num">3</td><td>A.J. Brown on IR, Loveland OUT, Bowers Q. Lots of need and money, but has spent $2 all season. Made two free adds on Sunday.</td></tr>
+      <tr><td>Team Whitehead</td><td class="num">$70</td><td class="num">4</td><td></td></tr>
+      <tr><td>Chuban Missles</td><td class="num">$69</td><td class="num">5</td><td>Higgins Q. Has taken its recent adds (Cameron, Perine, Justice Hill) free, not by claim.</td></tr>
+      <tr><td>This Sucks</td><td class="num">$0</td><td class="num">6</td><td>Can only bid $0. Owns Charbonnet.</td></tr>
+      <tr><td>Team Jensen</td><td class="num">$55</td><td class="num">7</td><td>The league's most active bidder. Has paid exactly $15 for a top add twice. <strong>The likeliest Bryant rival.</strong></td></tr>
+      <tr><td>Team Carnahan</td><td class="num">$55</td><td class="num">8</td><td>Gibbs Q (ankle) and Gainwell on IR. Paid $10 for Joe Milton last week. <strong>Expect its money to go to Vaki.</strong> Also owns Sutton.</td></tr>
+      <tr><td>Team Carvalho</td><td class="num">$27</td><td class="num">9</td><td>Tuten and Skattebo both Q. Collects backup RBs at $1–3. <strong>The likeliest Wilson rival.</strong></td></tr>
+      <tr><td>His Airdness</td><td class="num">$8</td><td class="num">10</td><td>Nearly out. Paid $6 for Malachi Fields and $1 for Cam Ward last week.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Last week's processing (December 2): Carnahan, Joe Milton $10 · His Airdness, Malachi Fields $6 and Cam Ward $1 · Carvalho, Devin Singletary $3. No losing bids were recorded. Team Whitehead placed no claims. Everything else since has been a $0 free-agent add. The league has spent $418 of $1,000, and three teams hold $298 of what's left.</p>
+
+  <p class="stamp">Sources: <a href="https://www.footballguys.com/waiver-wire">Footballguys (waiver report)</a> · <a href="https://www.cbssports.com/fantasy/football/news/week-14-fantasy-football-waiver-wire-sione-vaki-deserves-priority-as-we-await-jahmyr-gibbs-injury-updates/">CBS (Week 14 waiver wire)</a> · <a href="https://sports.yahoo.com/fantasy/articles/ranking-top-10-waiver-wire-040812707.html">Yahoo (top 10 targets)</a> · <a href="https://www.rotoballer.com/faab-waiver-wire-advice-week-14-fantasy-pickups-2026/2015330">RotoBaller (FAAB)</a> · <a href="https://www.fantasypros.com/2026/12/top-5-fantasy-football-waiver-wire-priority-pickups-week-14-2026/">FantasyPros (priority pickups)</a> · <a href="https://www.si.com/onsi/fantasy/waiver-wire/add-pickup-week-14-fantasy-football-wide-receivers-pat-bryant-xavier-restrepo">SI (Bryant)</a> · <a href="https://www.nfl.com/news/lions-rb-jahmyr-gibbs-avoids-major-ankle-injury-despite-hearing-a-bunch-of-cracks">NFL.com (Gibbs)</a> · <a href="https://athlonsports.com/nfl/seattle-seahawks/seahawks-zach-charbonnet-emanuel-wilson-power-run-game-mnf-cowboys">Athlon (Seahawks run game)</a> · <a href="https://www.cbssports.com/fantasy/football/news/colts-seth-mcgowan-will-miss-time-with-hamstring-injury/">CBS (McGowan)</a> · <a href="https://www.rotowire.com/football/article/nfl-box-score-breakdown-week-13-recap-usage-stats-150430">RotoWire (Week 13 usage)</a></p>
+</div>
+</body>
+</html>
