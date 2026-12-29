@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 17 — Fantasy Football — W Jamm</title>
+<meta name="description" content="NUVI Alumni 2026, Week 17: final-week points standings through Week 16, waiver report, FAAB market read, and ranked roster moves for Team Whitehead.">
+<link rel="stylesheet" href="../../cfm/cfm.css">
+<style>
+  .tbl { width: 100%; border-collapse: collapse; margin: 1rem 0 1.25rem; font-size: 0.93rem; }
+  .tbl th, .tbl td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  .tbl th { color: var(--ink-soft); font-size: 0.78rem; letter-spacing: 0.07em; text-transform: uppercase; font-weight: 700; }
+  .tbl td.num, .tbl th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .tag { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em;
+         text-transform: uppercase; padding: 0.15rem 0.5rem; border-radius: 999px;
+         border: 1px solid var(--rule); color: var(--ink-soft); white-space: nowrap; }
+  .tag.hi { color: var(--accent); border-color: var(--accent); }
+  .move { border: 1px solid var(--rule); border-radius: 12px; background: var(--card);
+          padding: 1.2rem 1.4rem; margin: 1.25rem 0; }
+  .move h3 { margin-top: 0; }
+  .move .line { color: var(--ink-soft); font-size: 0.9rem; margin-bottom: 0.9rem; }
+  .move .line strong { color: var(--ink); }
+  .alert { border-left: 3px solid var(--accent); padding: 0.3rem 0 0.3rem 1.1rem; margin: 1.25rem 0; }
+  .stamp { color: var(--ink-soft); font-size: 0.85rem; }
+  .pt { display: inline-block; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.06em;
+        padding: 0.1rem 0.34rem; border-radius: 4px; border: 1px solid var(--accent); color: var(--accent); }
+  .zero { color: var(--ink-soft); }
+  .sc { color: var(--ink-soft); font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<div class="wrap">
+<nav class="site-nav"><a href="../">← Fantasy Football</a></nav>
+<p class="kicker">NUVI Alumni 2026</p>
+<h1>Week 17</h1>
+<p class="sub">Team Whitehead · 12 points, 8th in the standings · six top-five weeks · 1,797.86 points for · $70 FAAB remaining · waiver priority 4th of 10 · final week of the season</p>
+
+
+<h2>Standings</h2>
+<p class="stamp">Through Week 16 · Weeks 1–9: one point for winning your matchup, one point for a weekly top-five score · from Week 10: 2 points per top-five finish, and matchups no longer count · ties broken by total points for · computed from every team's weekly score on the ESPN API · "Chubba for the Dub?" is the team listed as Chuban Missles on earlier pages</p>
+
+<div class="scroll">
+<table class="tbl">
+<thead><tr><th class="num">#</th><th>Team</th><th class="num">Pts</th><th class="num">Record (Wk 1–9)</th><th class="num">Top 5</th><th class="num">Points For</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td>Chubba for the Dub?</td><td class="num"><strong>23</strong></td><td class="num">6–3</td><td class="num">12</td><td class="num">2,153.88</td></tr>
+<tr><td class="num">2</td><td>Team Jensen</td><td class="num"><strong>23</strong></td><td class="num">7–2</td><td class="num">12</td><td class="num">1,917.60</td></tr>
+<tr><td class="num">3</td><td>His Airdness</td><td class="num"><strong>20</strong></td><td class="num">5–4</td><td class="num">10</td><td class="num">1,906.98</td></tr>
+<tr><td class="num">4</td><td>Team Carvalho</td><td class="num"><strong>19</strong></td><td class="num">7–2</td><td class="num">8</td><td class="num">1,909.08</td></tr>
+<tr><td class="num">5</td><td>Team Carnahan</td><td class="num"><strong>18</strong></td><td class="num">4–5</td><td class="num">9</td><td class="num">1,899.16</td></tr>
+<tr><td class="num">6</td><td>Team Stowell</td><td class="num"><strong>16</strong></td><td class="num">5–4</td><td class="num">8</td><td class="num">1,846.36</td></tr>
+<tr><td class="num">7</td><td>Team Lackey</td><td class="num"><strong>16</strong></td><td class="num">5–4</td><td class="num">8</td><td class="num">1,769.64</td></tr>
+<tr><td class="num">8</td><td>Team Whitehead</td><td class="num"><strong>12</strong></td><td class="num">3–6</td><td class="num">6</td><td class="num">1,797.86</td></tr>
+<tr><td class="num">9</td><td>Cee Deez Nuts</td><td class="num"><strong>9</strong></td><td class="num">3–6</td><td class="num">5</td><td class="num">1,692.58</td></tr>
+<tr><td class="num">10</td><td>This Sucks</td><td class="num"><strong>4</strong></td><td class="num">0–9</td><td class="num">2</td><td class="num">1,456.16</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>How the points were earned</h3>
+<div class="scroll">
+<table class="tbl">
+<thead><tr><th>Team</th><th class="num">Wk 1</th><th class="num">Wk 2</th><th class="num">Wk 3</th><th class="num">Wk 4</th><th class="num">Wk 5</th><th class="num">Wk 6</th><th class="num">Wk 7</th><th class="num">Wk 8</th><th class="num">Wk 9</th><th class="num">Wk 10</th><th class="num">Wk 11</th><th class="num">Wk 12</th><th class="num">Wk 13</th><th class="num">Wk 14</th><th class="num">Wk 15</th><th class="num">Wk 16</th><th class="num">Total</th></tr></thead>
+<tbody>
+<tr><td>Chubba for the Dub?</td><td class="num"><span class="pt">W</span><br><span class="sc">108.96</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">124.88</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">133.90</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">172.94</span></td><td class="num"><span class="zero">—</span><br><span class="sc">124.00</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">110.86</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">146.28</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">187.18</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">134.52</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">135.96</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">134.90</span></td><td class="num"><span class="zero">—</span><br><span class="sc">125.22</span></td><td class="num"><span class="zero">—</span><br><span class="sc">92.14</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">139.48</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">158.28</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">124.38</span></td><td class="num"><strong>23</strong></td></tr>
+<tr><td>Team Jensen</td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">132.16</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">110.80</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">137.44</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">112.48</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">136.76</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">123.46</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">122.42</span></td><td class="num"><span class="pt">W</span><br><span class="sc">106.10</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">138.78</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">130.36</span></td><td class="num"><span class="zero">—</span><br><span class="sc">84.80</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">128.92</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">139.92</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">123.18</span></td><td class="num"><span class="zero">—</span><br><span class="sc">117.58</span></td><td class="num"><span class="zero">—</span><br><span class="sc">72.44</span></td><td class="num"><strong>23</strong></td></tr>
+<tr><td>His Airdness</td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">150.12</span></td><td class="num"><span class="zero">—</span><br><span class="sc">98.66</span></td><td class="num"><span class="zero">—</span><br><span class="sc">101.04</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">130.90</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">135.26</span></td><td class="num"><span class="zero">—</span><br><span class="sc">79.38</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">122.12</span></td><td class="num"><span class="zero">—</span><br><span class="sc">107.60</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">106.28</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">179.92</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">161.86</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">134.06</span></td><td class="num"><span class="zero">—</span><br><span class="sc">68.40</span></td><td class="num"><span class="zero">—</span><br><span class="sc">87.62</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">130.36</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">113.40</span></td><td class="num"><strong>20</strong></td></tr>
+<tr><td>Team Carvalho</td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">153.00</span></td><td class="num"><span class="pt">W</span><br><span class="sc">108.70</span></td><td class="num"><span class="zero">—</span><br><span class="sc">88.86</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">128.58</span></td><td class="num"><span class="pt">W</span><br><span class="sc">128.04</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">138.70</span></td><td class="num"><span class="pt">W</span><br><span class="sc">110.32</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">115.98</span></td><td class="num"><span class="zero">—</span><br><span class="sc">95.80</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">153.26</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">112.36</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">130.02</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">156.92</span></td><td class="num"><span class="zero">—</span><br><span class="sc">109.94</span></td><td class="num"><span class="zero">—</span><br><span class="sc">88.70</span></td><td class="num"><span class="zero">—</span><br><span class="sc">89.90</span></td><td class="num"><strong>19</strong></td></tr>
+<tr><td>Team Carnahan</td><td class="num"><span class="pt">T5</span><br><span class="sc">129.52</span></td><td class="num"><span class="zero">—</span><br><span class="sc">94.82</span></td><td class="num"><span class="zero">—</span><br><span class="sc">100.36</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">124.48</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">164.16</span></td><td class="num"><span class="pt">W</span><br><span class="sc">110.60</span></td><td class="num"><span class="zero">—</span><br><span class="sc">115.44</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">107.96</span></td><td class="num"><span class="pt">W</span><br><span class="sc">102.66</span></td><td class="num"><span class="zero">—</span><br><span class="sc">121.42</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">119.80</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">163.70</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">111.70</span></td><td class="num"><span class="zero">—</span><br><span class="sc">75.96</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">142.54</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">114.04</span></td><td class="num"><strong>18</strong></td></tr>
+<tr><td>Team Stowell</td><td class="num"><span class="pt">W</span><br><span class="sc">110.10</span></td><td class="num"><span class="zero">—</span><br><span class="sc">100.36</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">125.84</span></td><td class="num"><span class="zero">—</span><br><span class="sc">97.60</span></td><td class="num"><span class="zero">—</span><br><span class="sc">107.94</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">118.12</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">123.78</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">113.30</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">120.00</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">140.42</span></td><td class="num"><span class="zero">—</span><br><span class="sc">101.70</span></td><td class="num"><span class="zero">—</span><br><span class="sc">128.64</span></td><td class="num"><span class="zero">—</span><br><span class="sc">101.38</span></td><td class="num"><span class="zero">—</span><br><span class="sc">103.24</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">153.24</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">100.70</span></td><td class="num"><strong>16</strong></td></tr>
+<tr><td>Team Lackey</td><td class="num"><span class="zero">—</span><br><span class="sc">86.98</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">143.20</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">136.74</span></td><td class="num"><span class="zero">—</span><br><span class="sc">96.98</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">130.68</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">114.24</span></td><td class="num"><span class="zero">—</span><br><span class="sc">116.26</span></td><td class="num"><span class="zero">—</span><br><span class="sc">107.32</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">134.98</span></td><td class="num"><span class="zero">—</span><br><span class="sc">88.90</span></td><td class="num"><span class="zero">—</span><br><span class="sc">44.50</span></td><td class="num"><span class="zero">—</span><br><span class="sc">105.12</span></td><td class="num"><span class="zero">—</span><br><span class="sc">83.36</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">156.78</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">124.00</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">99.60</span></td><td class="num"><strong>16</strong></td></tr>
+<tr><td>Team Whitehead</td><td class="num"><span class="pt">T5</span><br><span class="sc">118.06</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">114.22</span></td><td class="num"><span class="zero">—</span><br><span class="sc">84.26</span></td><td class="num"><span class="pt">W</span><br><span class="sc">109.42</span></td><td class="num"><span class="zero">—</span><br><span class="sc">115.00</span></td><td class="num"><span class="zero">—</span><br><span class="sc">95.60</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">148.08</span></td><td class="num"><span class="zero">—</span><br><span class="sc">98.56</span></td><td class="num"><span class="zero">—</span><br><span class="sc">72.56</span></td><td class="num"><span class="zero">—</span><br><span class="sc">99.70</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">130.46</span></td><td class="num"><span class="zero">—</span><br><span class="sc">113.14</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">137.88</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">147.24</span></td><td class="num"><span class="zero">—</span><br><span class="sc">119.14</span></td><td class="num"><span class="zero">—</span><br><span class="sc">94.54</span></td><td class="num"><strong>12</strong></td></tr>
+<tr><td>Cee Deez Nuts</td><td class="num"><span class="zero">—</span><br><span class="sc">114.20</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">109.02</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">134.20</span></td><td class="num"><span class="zero">—</span><br><span class="sc">108.38</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">154.62</span></td><td class="num"><span class="zero">—</span><br><span class="sc">93.88</span></td><td class="num"><span class="zero">—</span><br><span class="sc">91.00</span></td><td class="num"><span class="pt">W</span> <span class="pt">T5</span><br><span class="sc">119.78</span></td><td class="num"><span class="zero">—</span><br><span class="sc">87.92</span></td><td class="num"><span class="zero">—</span><br><span class="sc">104.46</span></td><td class="num"><span class="zero">—</span><br><span class="sc">83.64</span></td><td class="num"><span class="zero">—</span><br><span class="sc">107.60</span></td><td class="num"><span class="zero">—</span><br><span class="sc">85.06</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">131.08</span></td><td class="num"><span class="zero">—</span><br><span class="sc">104.84</span></td><td class="num"><span class="zero">—</span><br><span class="sc">62.90</span></td><td class="num"><strong>9</strong></td></tr>
+<tr><td>This Sucks</td><td class="num"><span class="zero">—</span><br><span class="sc">81.32</span></td><td class="num"><span class="zero">—</span><br><span class="sc">85.88</span></td><td class="num"><span class="zero">—</span><br><span class="sc">102.84</span></td><td class="num"><span class="zero">—</span><br><span class="sc">110.26</span></td><td class="num"><span class="zero">—</span><br><span class="sc">96.90</span></td><td class="num"><span class="zero">—</span><br><span class="sc">83.24</span></td><td class="num"><span class="zero">—</span><br><span class="sc">79.72</span></td><td class="num"><span class="zero">—</span><br><span class="sc">57.86</span></td><td class="num"><span class="zero">—</span><br><span class="sc">89.54</span></td><td class="num"><span class="zero">—</span><br><span class="sc">126.94</span></td><td class="num"><span class="zero">—</span><br><span class="sc">83.86</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">132.74</span></td><td class="num"><span class="pt">T5</span><br><span class="sc">106.78</span></td><td class="num"><span class="zero">—</span><br><span class="sc">90.96</span></td><td class="num"><span class="zero">—</span><br><span class="sc">54.38</span></td><td class="num"><span class="zero">—</span><br><span class="sc">72.94</span></td><td class="num"><strong>4</strong></td></tr>
+</tbody>
+</table>
+</div>
+<h3>Weekly top-five cut line</h3>
+<ul>
+<li><strong>Week 1</strong>: cut line 118.06. Sixth place (Cee Deez Nuts) scored 114.20, a 3.86-point miss. Top five: Team Carvalho 153.00, His Airdness 150.12, Team Jensen 132.16, Team Carnahan 129.52, Team Whitehead 118.06.</li>
+<li><strong>Week 2</strong>: cut line 109.02. Sixth place (Team Carvalho) scored 108.70, a <strong>0.32-point miss</strong>. Top five: Team Lackey 143.20, Chubba for the Dub? 124.88, Team Whitehead 114.22, Team Jensen 110.80, Cee Deez Nuts 109.02.</li>
+<li><strong>Week 3</strong>: cut line 125.84. Sixth place (This Sucks) scored 102.84, a 23.00-point miss. Top five: Team Jensen 137.44, Team Lackey 136.74, Cee Deez Nuts 134.20, Chubba for the Dub? 133.90, Team Stowell 125.84.</li>
+<li><strong>Week 4</strong>: cut line 112.48. Sixth place (This Sucks) scored 110.26, a <strong>2.22-point miss</strong>. Top five: Chubba for the Dub? 172.94, His Airdness 130.90, Team Carvalho 128.58, Team Carnahan 124.48, Team Jensen 112.48.</li>
+<li><strong>Week 5</strong>: cut line 130.68. Sixth place (Team Carvalho) scored 128.04, a <strong>2.64-point miss</strong>. Top five: Team Carnahan 164.16, Cee Deez Nuts 154.62, Team Jensen 136.76, His Airdness 135.26, Team Lackey 130.68.</li>
+<li><strong>Week 6</strong>: cut line 110.86. Sixth place (Team Carnahan) scored 110.60, a <strong>0.26-point miss</strong>. Top five: Team Carvalho 138.70, Team Jensen 123.46, Team Stowell 118.12, Team Lackey 114.24, Chubba for the Dub? 110.86.</li>
+<li><strong>Week 7</strong>: cut line 122.12. Sixth place (Team Lackey) scored 116.26, a 5.86-point miss. Top five: Team Whitehead 148.08, Chubba for the Dub? 146.28, Team Stowell 123.78, Team Jensen 122.42, His Airdness 122.12.</li>
+<li><strong>Week 8</strong>: cut line 107.96. Sixth place (His Airdness) scored 107.60, a <strong>0.36-point miss</strong>. Top five: Chubba for the Dub? 187.18, Cee Deez Nuts 119.78, Team Carvalho 115.98, Team Stowell 113.30, Team Carnahan 107.96.</li>
+<li><strong>Week 9</strong>: cut line 106.28. Sixth place (Team Carnahan) scored 102.66, a 3.62-point miss. Top five: Team Jensen 138.78, Team Lackey 134.98, Chubba for the Dub? 134.52, Team Stowell 120.00, His Airdness 106.28.</li>
+<li><strong>Week 10</strong> (2 pts each): cut line 130.36. Sixth place (This Sucks) scored 126.94, a 3.42-point miss. Top five: His Airdness 179.92, Team Carvalho 153.26, Team Stowell 140.42, Chubba for the Dub? 135.96, Team Jensen 130.36.</li>
+<li><strong>Week 11</strong> (2 pts each): cut line 112.36. Sixth place (Team Stowell) scored 101.70, a 10.66-point miss. Top five: His Airdness 161.86, Chubba for the Dub? 134.90, Team Whitehead 130.46, Team Carnahan 119.80, Team Carvalho 112.36.</li>
+<li><strong>Week 12</strong> (2 pts each): cut line 128.92. Sixth place (Team Stowell) scored 128.64, a <strong>0.28-point miss</strong>. Top five: Team Carnahan 163.70, His Airdness 134.06, This Sucks 132.74, Team Carvalho 130.02, Team Jensen 128.92.</li>
+<li><strong>Week 13</strong> (2 pts each): cut line 106.78. Sixth place (Team Stowell) scored 101.38, a 5.40-point miss. Top five: Team Carvalho 156.92, Team Jensen 139.92, Team Whitehead 137.88, Team Carnahan 111.70, This Sucks 106.78.</li>
+<li><strong>Week 14</strong> (2 pts each): cut line 123.18. Sixth place (Team Carvalho) scored 109.94, a 13.24-point miss. Top five: Team Lackey 156.78, Team Whitehead 147.24, Chubba for the Dub? 139.48, Cee Deez Nuts 131.08, Team Jensen 123.18.</li>
+<li><strong>Week 15</strong> (2 pts each): cut line 124.00. Sixth place (Team Whitehead) scored 119.14, a 4.86-point miss. Top five: Chubba for the Dub? 158.28, Team Stowell 153.24, Team Carnahan 142.54, His Airdness 130.36, Team Lackey 124.00.</li>
+<li><strong>Week 16</strong> (2 pts each): cut line 99.60. Sixth place (Team Whitehead) scored 94.54, a 5.06-point miss. Top five: Chubba for the Dub? 124.38, Team Carnahan 114.04, His Airdness 113.40, Team Stowell 100.70, Team Lackey 99.60.</li>
+</ul>
+<h3>What the table says</h3>
+<p><strong>It's a tie at the top, 23–23.</strong> Chubba for the Dub? had the high score again in Week 16 (124.38), its fifth top-five finish in seven weeks since matchups stopped counting. Team Jensen scored 72.44, ninth, and stayed at 23. The tiebreak is points for, and Chubba leads that by 236.28. So on the points table, Jensen finishes first only if it makes the top five in Week 17 and Chubba doesn't. Nobody else can reach 23: His Airdness has 20 and can get to 22 at most.</p>
+<p><strong>Week 16 had the lowest cut line of the season, 99.60.</strong> Team Lackey made it by 5.06 over Team Whitehead, and Whitehead finished sixth for the second week running. Since Week 10 the line has been 130.36, 112.36, 128.92, 106.78, 123.18, 124.00 and 99.60, an average of about 118. A low-scoring week rewarded the teams that got a floor out of every slot. Team Jensen, Team Carvalho, This Sucks and Cee Deez Nuts all scored under 90.</p>
+<p><strong>Third through fifth are separated by two points.</strong> His Airdness has 20, Team Carvalho 19 and Team Carnahan 18. Carnahan's second straight top-five week put it two points clear of Stowell and Lackey (16 each). It also leads both of them in points for, so Carnahan can't finish lower than 5th. A Carnahan top five combined with a Carvalho miss would swap 4th and 5th.</p>
+<p><strong>Several places are locked going into the final week.</strong> Whitehead (12) can't reach 16 and Cee Deez Nuts (9) can't reach 12, so 8th through 10th are set. What's still live is 1st (Chubba or Jensen), 3rd and 4th (His Airdness, Carvalho, Carnahan) and 6th and 7th (Stowell and Lackey, separated by 76.72 points for). The format's usual lesson holds to the end: one big week is worth exactly as much as one barely-made-it week, so play the lineup with the highest ceiling.</p>
+<p class="stamp">The league hasn't confirmed on this page whether the points table decides the title or ESPN's bracket does. For reference only: ESPN's 4-team bracket, seeded by points for, also has Team Jensen against Chubba for the Dub? in its two-week final (Weeks 16–17), with Chubba ahead 124.38–72.44 after the first week. This page doesn't call a champion.</p>
+
+<h2>Waiver Report (Tuesday)</h2>
+<p class="stamp">Generated Tuesday, December 29, 2026, about 2:30pm MT · all Week 16 games final (Monday night included) · league data pulled live from the ESPN API · all 300 pool players checked are on waivers until claims process Wednesday, December 30, at 1:00am MT · <strong>this is the last waiver run of the season</strong></p>
+
+<h3>The short version</h3>
+<ul>
+<li><strong>Bid $56 on Caleb Douglas (WR, MIA). No drop needed</strong>, since you still have an open bench spot. He saw 13 targets in Week 16 and caught 8 for 180 yards (26.0 points). His Week 17 projection is 12.2, the best of any non-QB in the pool and better than Concepcion (10.3) in your FLEX.</li>
+<li><strong>Bid $8 on Antonio Williams (WR, WSH), dropping Saquon Barkley.</strong> Barkley's season is over. Williams has scored 14.6 and 21.3 since coming back from his knee injury.</li>
+<li><strong>Bid $4 on Konata Mumpfield (WR, LAR), dropping Keaton Mitchell.</strong> Mumpfield has scored 9.7, 16.9 and 13.3 over the last three weeks. Mitchell is projected for 2.2.</li>
+<li><strong>That's $68 of your $70.</strong> FAAB is worth nothing after tonight, so the usual "wait and get him free Wednesday" advice doesn't apply. Any dollar you keep is a dollar wasted.</li>
+<li><strong>Then start Douglas in FLEX alongside Flowers and bench Concepcion</strong>, unless Douglas picks up an injury tag. Flowers plays Thursday night (BAL at CIN, 6:15pm MT).</li>
+</ul>
+
+<h3>What's at stake, honestly</h3>
+<p>Not much on the standings. Team Whitehead is locked into 8th whatever happens in Week 17. A top-five week would add 2 points (12 → 14) without changing the position. ESPN's consolation ladder has Whitehead ahead of This Sucks 94.54–72.94 after the first week of a two-week game. So these moves buy a couple of projected points toward one last top-five finish and the consolation win. They cost nothing, which is why they're still worth doing.</p>
+
+<h3>The market tonight</h3>
+<p>Last week was the league's most expensive night of the season. On December 23 Chubba for the Dub? paid $56 for Samaje Perine, and Team Jensen paid $40 for Emanuel Wilson, $10 for Brian Robinson Jr. and $5 for Gunnar Helm. On December 24 Chubba paid $13 for Bryce Young. Since then there have been only $0 free-agent adds (His Airdness: Restrepo, Bigsby, Virgil, TeSlaa · This Sucks: Wallace, Allgeier, Cousins).</p>
+<div class="scroll">
+<table class="tbl">
+<thead><tr><th>Team</th><th class="num">FAAB left</th><th class="num">Waiver order</th><th>Can it beat $56 on Douglas?</th></tr></thead>
+<tbody>
+<tr><td>Cee Deez Nuts</td><td class="num">$100</td><td class="num">1</td><td>Has the money, but its biggest bid all season was $4 and it has never won a claim</td></tr>
+<tr><td>Team Lackey</td><td class="num">$100</td><td class="num">2</td><td>Has the money, but has never placed a winning bid</td></tr>
+<tr><td>Team Stowell</td><td class="num">$98</td><td class="num">3</td><td>Has the money, but its biggest bid ever was $6</td></tr>
+<tr><td>Team Whitehead</td><td class="num">$70</td><td class="num">4</td><td>—</td></tr>
+<tr><td>Team Carnahan</td><td class="num">$55</td><td class="num">6</td><td>No: $55 is everything it has</td></tr>
+<tr><td>Team Carvalho</td><td class="num">$7</td><td class="num">7</td><td>No</td></tr>
+<tr><td>This Sucks · His Airdness · Team Jensen · Chubba for the Dub?</td><td class="num">$0</td><td class="num">5 · 8 · 9 · 10</td><td>No. A $0 claim from any of them loses to any $1 bid</td></tr>
+</tbody>
+</table>
+</div>
+<p>Carnahan is the one team with a reason and a habit: it is fighting for 4th, it has bid $8–10 several times, and it has $55. Bidding $56 puts Douglas out of its reach entirely. The three teams with more money are all in the 6th–9th group and have never bid more than $6. The two title contenders are out of FAAB.</p>
+
+<div class="move">
+<h3>1. Caleb Douglas (WR, MIA) — bid $56, no drop</h3>
+<p class="line"><span class="tag hi">Medium conviction</span> &nbsp; <strong>Week 17:</strong> BUF at MIA, Sun 11:00am MT · ESPN projection 12.2 · last five weeks 7.9, 11.0, 12.4, 3.6, 26.0 · 38% rostered</p>
+<p>Douglas had 13 targets in Week 16 and turned them into 180 yards (26.0 points, the best Week 16 score of any pool receiver projected above 7 points this week). He is volatile (one target in Week 15), so this is not a lock. But his median is above Concepcion's: Concepcion is playing through a knee problem and scored 5.6 and 5.5 over the last two weeks. The Bills game is at home. Since the money is useless after tonight, the price only has to clear the one team that might want him.</p>
+</div>
+
+<div class="move">
+<h3>2. Antonio Williams (WR, WSH) — bid $8, drop Saquon Barkley</h3>
+<p class="line"><span class="tag">Medium-low conviction</span> &nbsp; <strong>Week 17:</strong> WSH at JAX, Sat 2:30pm MT · projection 10.8 · last two weeks 14.6, 21.3 · 22% rostered</p>
+<p>Williams returned from a knee injury in Week 15. He had a touchdown that week and 103 yards and a touchdown on 5 of 6 targets in Week 16. McLaurin is on IR, and Williams's snaps were expected to grow. His main value to you is as a Saturday option. If Concepcion or Douglas has a problem, you can make the swap before Sunday. Barkley is on season-ending IR, so dropping him costs nothing for Week 17. (Your IR slot is taken by Malik Washington, which is why Barkley is sitting on the bench.)</p>
+</div>
+
+<div class="move">
+<h3>3. Konata Mumpfield (WR, LAR) — bid $4, drop Keaton Mitchell</h3>
+<p class="line"><span class="tag">Low conviction</span> &nbsp; <strong>Week 17:</strong> LAR at TB, Sun 11:00am MT · projection 11.3 · last three weeks 9.7, 16.9, 13.3 · 23% rostered</p>
+<p>With Puka Nacua on IR, Mumpfield has been a steady double-digit scorer. He's a bench piece here, an 11am Sunday alternative to Concepcion. Mitchell is projected for 2.2 and scored 0.7 last week, so there's nothing to lose by dropping him. If this claim fails, Mumpfield will very likely be free Wednesday morning.</p>
+</div>
+
+<h3>Drops, and what to keep</h3>
+<ul>
+<li><strong>Saquon Barkley</strong>: season-ending IR; zero value for the last week.</li>
+<li><strong>Keaton Mitchell</strong>: 2.2 projected, a Chargers backup. He's the worst active player you have.</li>
+<li><strong>Keep Rachaad White</strong> (3.4 projected). He's your only RB behind Taylor and Coleman if one of them is scratched, and he plays Saturday, so you'd know in time.</li>
+<li><strong>Keep Kittle at TE.</strong> His 12.3 projection is well above the best free TE (Colby Parkinson, 8.8, questionable), even after his 4.7 in Week 16.</li>
+<li><strong>QB:</strong> Allen (23.4 projected at MIA) is not in question.</li>
+</ul>
+
+<h3>Likely free after waivers clear Wednesday</h3>
+<p>Most of the pool, as usual. If any claim above fails, or for one more late-game option, these should be $0 adds Wednesday morning (grab them early, because this league's $0 adds happen between about 6 and 10am):</p>
+<ul>
+<li><strong>Marvin Harrison Jr.</strong> (HOU, Mon 6:15pm MT at GB, projection 9.8, 15.8 and 18.6 the last two weeks). The Monday kickoff makes him a useful final FLEX for late swaps.</li>
+<li><strong>Savion Williams</strong> (GB, Monday night, projection 10.3, 22.5 in Week 16).</li>
+<li><strong>Quentin Johnston</strong> (LAC, Sat 6:00pm MT vs KC, projection 7.8, 12.2 and 15.4 the last two weeks).</li>
+<li><strong>Dylan Sampson</strong> (CLE RB, projection 11.1). He's the best RB in the pool if Taylor or Coleman has a problem late in the week.</li>
+</ul>
+
+<h3>Your Week 17 lineup as it stands</h3>
+<div class="scroll">
+<table class="tbl">
+<thead><tr><th>Slot</th><th>Player</th><th>Game (MT)</th><th class="num">Proj</th></tr></thead>
+<tbody>
+<tr><td>QB</td><td>Josh Allen</td><td>BUF at MIA · Sun 11:00am</td><td class="num">23.4</td></tr>
+<tr><td>RB</td><td>Jonathan Taylor</td><td>IND at CLE · Sun 11:00am</td><td class="num">14.7</td></tr>
+<tr><td>RB</td><td>Jonah Coleman</td><td>DEN at NE · Sun 6:20pm</td><td class="num">12.6</td></tr>
+<tr><td>WR</td><td>Jameson Williams</td><td>DET at CHI · Sun 2:25pm</td><td class="num">12.7</td></tr>
+<tr><td>WR</td><td>Rome Odunze</td><td>DET at CHI · Sun 2:25pm</td><td class="num">11.7</td></tr>
+<tr><td>TE</td><td>George Kittle</td><td>PHI at SF · Sun 2:25pm</td><td class="num">12.3</td></tr>
+<tr><td>FLEX</td><td>Zay Flowers</td><td>BAL at CIN · <strong>Thu 6:15pm</strong></td><td class="num">15.0</td></tr>
+<tr><td>FLEX</td><td>KC Concepcion → <strong>Caleb Douglas</strong> if claimed</td><td>IND at CLE / BUF at MIA · Sun 11:00am</td><td class="num">10.3 → 12.2</td></tr>
+</tbody>
+</table>
+</div>
+<p>As set, this projects about 112.7, or about 114.6 with Douglas in. That is right around the Week 10–16 cut-line average of 118. On the bench: Tyson (9.8), Waddle (9.6), White, plus whoever you claim.</p>
+
+<p class="stamp">Sources: ESPN fantasy API (scores, rosters, projections, transactions, FAAB, waiver order, kickoff times) · <a href="https://www.thefantasyfootballers.com/news/655533/caleb-douglas-career-high-180-yards-in-week-16/">Fantasy Footballers (Douglas, 180 yards in Week 16)</a> · <a href="https://www.draftsharks.com/fantasy-football-news/85126/antonio-williams-runs-third-but-delivers-in-return">Draft Sharks (Antonio Williams)</a> · <a href="https://www.thefantasyfootballers.com/news/655375/antonio-williams-2-records-game-winning-td-saturday/">Fantasy Footballers (Williams, Week 16)</a> · <a href="https://www.thefantasyfootballers.com/news/655134/kc-concepcion-cleared-to-face-baltimore/">Fantasy Footballers (Concepcion knee)</a></p>
+</div>
+</body>
+</html>
